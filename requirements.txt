@@ -1,0 +1,50 @@
+# TTS Manager - Virtual Nurse System Dependencies
+# Core AI and TTS dependencies
+google-generativeai>=0.3.0
+piper-tts>=1.2.0
+python-dotenv>=1.0.0
+
+# Audio processing
+numpy>=1.21.0
+sounddevice>=0.4.0
+soundfile>=0.12.0
+scipy>=1.9.0
+
+# System utilities
+pathlib2>=2.3.0
+asyncio-mqtt>=0.11.0
+
+# Development dependencies (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+isort>=5.12.0
+flake8>=6.0.0
+pre-commit>=3.0.0
+
+# Audio system dependencies (Linux/Raspberry Pi)
+# Install via system package manager:
+# sudo apt install libasound2-dev libportaudio2 libsndfile1
+
+# Additional TTS models (download separately)
+# zh_TW-huilin-medium.onnx - Traditional Chinese female voice
+# zh_CN-huayan-medium.onnx - Simplified Chinese female voice
+# zh_CN-changyang-medium.onnx - Simplified Chinese male voice
+
+# Hardware optimization (Raspberry Pi)
+# RPi.GPIO>=0.7.0  # Uncomment for GPIO control
+# gpiozero>=1.6.0  # Uncomment for simplified GPIO
+
+# Optional web interface dependencies
+# flask>=2.3.0
+# flask-cors>=4.0.0
+# websockets>=11.0.0
+
+# Optional monitoring and logging
+# prometheus_client>=0.17.0
+# loguru>=0.7.0
+
+# Security and encryption (for medical deployment)
+# cryptography>=41.0.0
+# bcrypt>=4.0.0
