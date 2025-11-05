@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# TTS temporary files
+temp_tts_output.wav
+*.wav
+
+# Models (too large for git)
+models/*.onnx
+models/*.json
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+system.log
